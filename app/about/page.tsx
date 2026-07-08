@@ -13,8 +13,8 @@ export default function AboutPage() {
         About Me
       </h1>
       <p className="mt-4 text-slate-600">
-        Hi, I&apos;m <strong className="text-primary">Isimbi Emelyne</strong>.
-        I&apos;m passionate about technology and I&apos;m currently learning
+        Hi, I'm <strong className="text-primary">Isimbi Emelyne.N</strong>.
+        I'm passionate about technology and I'm currently learning
         how to design and build modern web applications.
       </p>
 
@@ -25,7 +25,7 @@ export default function AboutPage() {
         <p className="mt-3 text-slate-600">
           I started by learning the basics of HTML, CSS, and JavaScript.
           From there, I moved on to React to understand how modern user
-          interfaces are built, and I&apos;m now learning TypeScript and
+          interfaces are built, and I'm now learning TypeScript and
           Next.js so I can build faster, better-structured, and more
           professional applications — like this website.
         </p>

@@ -15,12 +15,12 @@ export default function HomePage() {
           Welcome to my corner of the internet
         </span>
         <h1 className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-          Hi, I&apos;m <span className="text-primary">Isimbi Emelyne</span> 👋
+          Yo, C'est <span className="text-primary">Isimbi Emelyne.N</span> 👽
         </h1>
         <p className="max-w-2xl text-lg leading-8 text-slate-600">
-          I&apos;m a student developer learning how to build modern web
+          I'm a student developer learning how to build modern web
           applications. This site documents my learning journey, the goals
-          I&apos;m working towards, and the projects I build along the way —
+          I'm working towards, and the projects I build along the way —
           including this one, made with Next.js and Tailwind CSS.
         </p>
         <div className="flex flex-col gap-4 sm:flex-row">

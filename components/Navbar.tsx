@@ -19,7 +19,7 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 bg-primary text-white shadow-md">
       <nav className="mx-auto flex max-w-5xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
         <Link href="/" className="text-lg font-semibold tracking-tight">
-          Emelyne<span className="text-secondary">.</span>dev
+          NIE<span className="text-secondary">.</span>dev
         </Link>
 
         {/* Desktop links */}

@@ -19,12 +19,12 @@ export default function ContactPage() {
 
       <div className="mt-10 grid gap-6 sm:grid-cols-2">
         <a
-          href="mailto:isimbi.emelyne@example.com"
+          href="mailto:isimbiemelyne04@gmail.com"
           className="rounded-2xl border border-slate-200 p-6 shadow-sm transition-colors hover:border-primary"
         >
           <h2 className="font-semibold text-primary">✉️ Email</h2>
           <p className="mt-2 text-sm text-slate-600">
-            isimbi.emelyne@example.com
+            isimbiemelyne04@gmail.com
           </p>
         </a>
         <a
