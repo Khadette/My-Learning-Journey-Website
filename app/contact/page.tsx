@@ -28,16 +28,16 @@ export default function ContactPage() {
           </p>
         </a>
         <a
-          href="https://github.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="rounded-2xl border border-slate-200 p-6 shadow-sm transition-colors hover:border-primary"
-        >
-          <h2 className="font-semibold text-primary">💻 GitHub</h2>
-          <p className="mt-2 text-sm text-slate-600">
-            Check out my code and projects
-          </p>
-        </a>
+        href="https://github.com/Khadette"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="rounded-2xl border border-slate-200 p-6 shadow-sm transition-colors hover:border-primary"
+>
+  <h2 className="font-semibold text-primary">💻 GitHub</h2>
+  <p className="mt-2 text-sm text-slate-600">
+    Check out my code and projects
+  </p>
+</a>
       </div>
 
       <form className="mt-12 space-y-5" aria-label="Contact form">
